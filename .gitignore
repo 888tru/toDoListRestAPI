@@ -1,0 +1,22 @@
+# Binaries
+/bin
+/tmp
+
+# Go build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency caches
+/vendor/
+
